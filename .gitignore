@@ -1,0 +1,8 @@
+# Chặn đẩy file nặng & bí mậ
+node_modules/
+.env
+*.log
+# Đẩy lên GitHub
+# Nên đẩy lên Git:
+# package.json, package-lock.json
+# .env.example, src/, README.md
